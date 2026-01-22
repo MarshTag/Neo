@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Neo — Official Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+
+body{
+margin:0;
+background:linear-gradient(135deg,#050b2e,#2b0a5a);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+background:rgba(5,10,40,0.8);
+backdrop-filter:blur(12px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 32px;
+z-index:10;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+letter-spacing:1px;
+color:#7dd3fc;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+opacity:0.85;
+}
+
+nav a:hover{color:#c084fc;opacity:1;}
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+.hero h1{
+font-size:64px;
+margin-bottom:10px;
+}
+
+.hero span{color:#c084fc;}
+
+.hero p{
+max-width:650px;
+font-size:18px;
+opacity:0.85;
+}
+
+.hero button{
+margin-top:25px;
+padding:14px 30px;
+border:none;
+border-radius:14px;
+background:linear-gradient(135deg,#7dd3fc,#c084fc);
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.section{
+padding:100px 40px;
+max-width:1200px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#7dd3fc;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+border-radius:18px;
+padding:24px;
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+}
+
+.card h3{
+margin-top:0;
+color:#c084fc;
+}
+
+.timeline{
+max-width:800px;
+margin:auto;
+}
+
+.step{
+border-left:3px solid #7dd3fc;
+padding-left:16px;
+margin-bottom:20px;
+}
+
+footer{
+background:rgba(5,10,40,0.9);
+padding:30px;
+text-align:center;
+opacity:0.8;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">NEO</div>
+<nav>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#vision">Vision</a>
+<a href="#future">Future</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Welcome to <span>Neo</span></h1>
+<p>
+Neo is a creative technology platform focused on building games and websites. Neo creates interactive digital experiences across web, desktop, and future immersive platforms.
+</p>
+<button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Explore Neo</button>
+</section>
+
+<section class="section" id="about">
+<h2>What Is Neo?</h2>
+<div class="grid">
+<div class="card">
+<h3>🚀 Platform Focused</h3>
+<p>Neo is built around accessibility, modular systems, and multi-platform compatibility instead of raw speed benchmarks.</p>
+</div>
+<div class="card">
+<h3>🎮 Game & Web Creation</h3>
+<p>Neo focuses on developing games, interactive experiences, and modern websites instead of design tools or software platforms.</p>
+</div>
+<div class="card">
+<h3>🧩 Modular Systems</h3>
+<p>Neo focuses on customizable tools and expandable systems without relying on AI automation.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="features">
+<h2>Neo Core Features</h2>
+<div class="grid">
+<div class="card">
+<h3>🖥 Platform Compatibility</h3>
+<p>Neo is designed to work across desktop, web, mobile, and future VR platforms.</p>
+</div>
+<div class="card">
+<h3>🕶 VR Ready</h3>
+<p>Neo supports immersive VR-style environments and spatial workspace concepts.</p>
+</div>
+<div class="card">
+<h3>🌐 Cross Platform</h3>
+<p>Neo works seamlessly across web, desktop, and future platforms.</p>
+</div>
+<div class="card">
+<h3>🛠 Modular Design</h3>
+<p>Build and expand Neo systems using modular components.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="vision">
+<h2>Neo Vision</h2>
+<div class="timeline">
+<div class="step">
+<h3>Phase 1 — Foundation</h3>
+<p>Building the core platform and core systems.</p>
+</div>
+<div class="step">
+<h3>Phase 2 — Expansion</h3>
+<p>Adding tools, integrations, and creator systems.</p>
+</div>
+<div class="step">
+<h3>Phase 3 — Global Scale</h3>
+<p>Scaling Neo worldwide with enterprise-ready infrastructure.</p>
+</div>
+</div>
+</section>
+
+
+
+<footer>
+<p>Neo Platform © 2026</p>
+<p>Powered by Neo</p>
+</footer>
+
+</body>
+</html>
